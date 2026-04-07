@@ -1,0 +1,89 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# IDE files
+.vs/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.vcxproj*
+*.sln
+*.user
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+*.vc.db
+*.vcxproj.filters
+
+# Executables and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+
+# Object files
+*.obj
+*.o
+*.lo
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Debug files
+*.pdb
+*.ilk
+*.map
+
+# Profiling files
+*.pgc
+*.pgd
+*.rsp
+
+# Visual Studio Code
+.vscode/
+
+# CLion
+.idea/
+
+# Other editors
+*.swp
+*.swo
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Test results
+Testing/
+test_results/
